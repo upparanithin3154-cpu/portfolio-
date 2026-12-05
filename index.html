@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>U. Nithin | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0f0f1a;color:white}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#0f0f1a;position:sticky;top:0;z-index:100}
+nav h2{color:#a855f7;font-size:24px}
+nav h2 span{color:white}
+nav a{color:white;text-decoration:none;margin-left:25px;font-weight:500}
+nav a:hover{color:#a855f7}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:60px 8%;flex-wrap:wrap}
+.hero-text{max-width:550px}
+.hero-text h3{color:#a855f7;font-size:22px}
+.hero-text h1{font-size:52px;line-height:1.1;margin:10px 0}
+.hero-text h1 span{color:#a855f7}
+.hero-text p{color:#bbb;line-height:1.6;margin:15px 0 25px}
+.btn{display:inline-block;background:#a855f7;color:white;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin-right:10px}
+.btn2{border:1px solid #a855f7;color:white}
+.hero-img img{width:320px;height:320px;object-fit:cover;border-radius:50%;border:5px solid #a855f7;box-shadow:0 0 40px #a855f7}
+section{padding:60px 8%}
+h2.title{font-size:32px;margin-bottom:30px;text-align:center}
+h2.title span{color:#a855f7}
+.card{background:#1a1a2e;padding:25px;border-radius:15px;margin-bottom:20px}
+.card h3{color:#a855f7;margin-bottom:8px}
+.card p{color:#bbb;line-height:1.6}
+.skills{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
+.skill{background:#1a1a2e;border:1px solid #a855f7;padding:12px 25px;border-radius:30px;font-weight:bold}
+.project{background:#1a1a2e;padding:30px;border-radius:15px}
+.project a{color:#a855f7;text-decoration:none;font-weight:bold}
+.contact{text-align:center}
+.contact a{color:white;text-decoration:none;display:block;margin:8px 0}
+footer{text-align:center;padding:20px;color:#888}
+@media(max-width:700px){.hero{flex-direction:column-reverse;text-align:center}.hero-text h1{font-size:38px}.hero-img img{width:250px;height:250px;margin-bottom:30px}}
+</style>
+</head>
+<body>
+<nav>
+<h2>NITHIN<span>.</span></h2>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+<div class="hero" id="home">
+<div class="hero-text">
+<h3>Hello, I'm</h3>
+<h1>U. NITHIN<br><span>Web Developer</span></h1>
+<p>B.Tech CSE 4th Year Student. I build simple and beautiful websites using HTML, CSS and JavaScript. Currently building projects and learning to become a Full Stack Developer.</p>
+<a class="btn" href="#projects">View My Work</a>
+<a class="btn btn2" href="#contact">Contact Me</a>
+</div>
+<div class="hero-img">
+<img src="profile.jpg" alt="U. Nithin">
+</div>
+</div>
+<section id="about">
+<h2 class="title">About <span>Me</span></h2>
+<div class="card">
+<p>Hi! I'm U. Nithin from Anantapur, Andhra Pradesh. I am a B.Tech Computer Science Engineering student in 4th Year at Sri Venkatesa Perumal College of Engineering and Technology, Puttur.</p><br>
+<p>I love to build websites and solve real-life problems with code. My first live project is Nithin Expense Tracker - a web app to track daily expenses with graphs and filters.</p>
+</div>
+</section>
+<section id="skills">
+<h2 class="title">My <span>Skills</span></h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">GitHub Pages</div>
+<div class="skill">VS Code</div>
+<div class="skill">Git & GitHub</div>
+</div>
+</section>
+<section id="projects">
+<h2 class="title">My <span>Projects</span></h2>
+<div class="project">
+<h3 style="color:#a855f7">💰 Nithin Expense Tracker</h3><br>
+<p style="color:#bbb;line-height:1.6">A web app to track daily expenses easily. Features: Add/Delete Expenses, Category Filter, Category Totals, Date-wise Tracking, Monthly Expense Graph, Data saved in Browser.</p><br>
+<p style="color:white"><b>Tech:</b> HTML, CSS, JavaScript</p><br>
+<a href="https://upparanithin3154-cpu.github.io/expenses-tracker/" target="_blank">🔗 Live Demo →</a> &nbsp; | &nbsp;
+<a href="https://github.com/upparanithin3154-cpu/expenses-tracker" target="_blank">GitHub Code →</a>
+</div>
+</section>
+<section id="education">
+<h2 class="title">My <span>Education</span></h2>
+<div class="card">
+<h3>B.Tech - Computer Science Engineering</h3>
+<p>Sri Venkatesa Perumal College of Engineering and Technology, Puttur</p>
+<p>4th Year | Pursuing</p>
+</div>
+<div class="card">
+<h3>Intermediate - MPC</h3>
+<p>Sri Vivekananda Jr College, Anantapur</p>
+</div>
+<div class="card">
+<h3>SSC</h3>
+<p>A.P. Model School, Jagarajupalli</p>
+</div>
+</section>
+<section id="contact" class="contact">
+<h2 class="title">Contact <span>Me</span></h2>
+<a href="mailto:upparanithin3154@gmail.com">📧 upparanithin3154@gmail.com</a>
+<a href="tel:9110233697">📞 9110233697</a>
+<a href="https://www.linkedin.com/in/nithin5i5" target="_blank">💼 LinkedIn Profile</a>
+<a href="https://github.com/upparanithin3154-cpu" target="_blank">💻 GitHub Profile</a>
+<br><br>
+<a class="btn" href="mailto:upparanithin3154@gmail.com">Hire Me</a>
+</section>
+<footer>© 2026 U. Nithin | Made with ❤️</footer>
+</body>
+</html>
